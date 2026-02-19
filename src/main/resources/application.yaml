@@ -1,3 +1,6 @@
 spring:
-  application:
-    name: demo
+  datasource:
+    url: jdbc:oracle:thin:@//${EBS_DB_URL}
+    username: ${EBS_DB_USER:apps}
+    password: ${EBS_DB_PASSWORD:apps123}
+    driver-class-name: oracle.jdbc.OracleDriver
